@@ -27,6 +27,8 @@ npm run dev
 ```bash
 npm run build
 ```
-`custom.d.ts` permet de d'interpréter les fichiers SVG comme des modules au format string    
+
+**IMPORTANT**  
+`custom.d.ts` permet de d'interpréter les fichiers SVG et css comme des modules au format string    
 
 
