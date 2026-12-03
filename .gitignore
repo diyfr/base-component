@@ -133,3 +133,4 @@ lib
 .yarn/install-state.gz
 .pnp.*
 
+lib/

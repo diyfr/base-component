@@ -40,7 +40,7 @@ export default class Tabs extends BaseComponent {
     private showToast(msg: string, level: ToastLevel) {
         let toast = new Toast(msg, level, 5000);
         toast.onClose = () => {
-            toast.remove(this.element);
+            toast.remove();
         };
         toast.render(this.element);
     }
